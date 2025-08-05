@@ -1,103 +1,102 @@
-import Image from "next/image";
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm/6 text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-[family-name:var(--font-geist-mono)] font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="min-h-screen">
+      <div className="max-w-6xl mx-auto px-6 py-16">
+        <div className="text-center mb-16">
+          <h1 className="text-5xl md:text-7xl font-bold mb-6">
+            <span className="text-gradient">Spencer Hoggart</span>
+          </h1>
+          <p className="text-2xl md:text-3xl text-secondary mb-8 font-light">
+            Software Engineer & Data Scientist
+          </p>
+          <p className="text-lg text-secondary max-w-3xl mx-auto leading-relaxed mb-12">
+            Detail-oriented software engineer with expertise in full-stack development, data processing, 
+            and test automation. Building scalable applications with React, TypeScript, and modern data science tools.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+            <Link 
+              href="/about" 
+              className="bg-primary hover:bg-primary-dark text-white px-8 py-3 rounded-lg transition-colors font-medium"
+            >
+              Learn More About Me
+            </Link>
+            <a 
+              href="https://linkedin.com/in/spencer-hoggart" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="border border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-lg transition-colors font-medium"
+            >
+              View LinkedIn
+            </a>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+
+        <div className="grid md:grid-cols-3 gap-8 mb-16">
+          <div className="bg-muted/50 p-8 rounded-xl border border-border hover:shadow-lg transition-shadow">
+            <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+              <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </div>
+            <h3 className="text-xl font-semibold mb-3">Full-Stack Development</h3>
+            <p className="text-secondary">
+              Expert in React, TypeScript, and Node.js with experience building enterprise-scale applications 
+              serving thousands of users.
+            </p>
+          </div>
+
+          <div className="bg-muted/50 p-8 rounded-xl border border-border hover:shadow-lg transition-shadow">
+            <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
+              <svg className="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+              </svg>
+            </div>
+            <h3 className="text-xl font-semibold mb-3">Data Science & ML</h3>
+            <p className="text-secondary">
+              MSE in Data Science from UPenn with hands-on experience in machine learning, neural networks, 
+              and processing large datasets.
+            </p>
+          </div>
+
+          <div className="bg-muted/50 p-8 rounded-xl border border-border hover:shadow-lg transition-shadow">
+            <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+              <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 className="text-xl font-semibold mb-3">Test Automation</h3>
+            <p className="text-secondary">
+              Specialized in building comprehensive test suites with Jest and Testing Library, 
+              improving code reliability and team productivity.
+            </p>
+          </div>
+        </div>
+
+        <div className="text-center">
+          <h2 className="text-3xl font-bold mb-8">Recent Highlights</h2>
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="text-left">
+              <h3 className="text-xl font-semibold mb-2 text-primary">Software Engineer II at Technergetics</h3>
+              <p className="text-secondary mb-4">February 2023 - Present</p>
+              <p className="text-foreground">
+                Leading development of enterprise-scale React applications with 50+ modules, 
+                improving test coverage by 30% and reducing build errors by 25% in a 100+ package monorepo.
+              </p>
+            </div>
+            <div className="text-left">
+              <h3 className="text-xl font-semibold mb-2 text-accent">Data Science Master&apos;s Degree</h3>
+              <p className="text-secondary mb-4">University of Pennsylvania, 2025</p>
+              <p className="text-foreground">
+                Completed rigorous Ivy League curriculum covering machine learning, big data analytics, 
+                AI, and network science with a 3.87 GPA.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
